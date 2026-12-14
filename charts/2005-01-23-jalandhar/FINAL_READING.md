@@ -89,8 +89,8 @@ Symbolic, non-voting overlays: the Maya Calendar Round is **1 Chuwen 14 Muwan** 
 
 ## 8. Timing
 
-- Base rate: 94% of all days from birth to age 40 carry at least one two-tradition (MODERATE) overlap, so a single MODERATE window means little. STRONG overlaps cover 12.9% of days.
-- **Now (2026-01-23 → 2027-01-23)**: Career/status MODERATE (Western/Hellenistic + Sinic (BaZi + Zi Wei)); Family/roots/home MODERATE (Western/Hellenistic + Sinic (BaZi + Zi Wei)); Mind/education/craft MODERATE (Jyotisha + Sinic (BaZi + Zi Wei)). Active: Jyotisha Jupiter/Venus MD/AD; Western profection H10 Leo (Sun in natal H4); Sinic Da Yun 乙亥 (偏印/正官), Zi Wei decadal 兄弟 子 [庚子 hour], Zi Wei decadal 兄弟 亥 [辛丑 hour].
+- Base rate: 97% of all days from birth to age 40 carry at least one two-tradition (MODERATE) overlap, so a single MODERATE window means little. STRONG overlaps cover 12.9% of days.
+- **Now (2026-01-23 → 2027-01-23)**: Career/status MODERATE (Western/Hellenistic + Sinic (BaZi + Zi Wei)); Family/roots/home MODERATE (Western/Hellenistic + Sinic (BaZi + Zi Wei)); Mind/education/craft MODERATE (Jyotisha + Sinic (BaZi + Zi Wei)). Active: Jyotisha Jupiter/Venus MD/AD; Western profection H10 Leo (Sun in natal H4); Sinic Da Yun 乙亥 (偏印/正官), Zi Wei decadal 夫妻 亥 [庚子 hour], Zi Wei decadal 夫妻 戌 [辛丑 hour].
 - **Next STRONG window: 2027-01-23 → 2028-07-10**, Mind/education/craft activated by all three traditions (Jyotisha Jupiter/Venus MD/AD; Western profection H11 Virgo (Mercury in natal H3); Sinic Da Yun 乙亥 (偏印/正官), Zi Wei decadal 夫妻 亥 [庚子 hour], Zi Wei decadal 夫妻 戌 [辛丑 hour]). The natal grade for that domain is MODERATE; this marks *activation* only, not a good or bad outcome.
 - Zi Wei decadal palaces differ between the two hour charts; a Zi Wei activation is counted only when both hour charts activate the same domain.
 - Date precision: Vimshottari dates move about 4.06 days per clock minute; Da Yun start dates vary by a few days between conventions.

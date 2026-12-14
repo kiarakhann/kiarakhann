@@ -20,13 +20,13 @@ Invariant failures: none. Systems halted: none.
 
 | System | Datum | Primary | Validator | Difference | Stability | Confidence | Status |
 |---|---|---|---|---|---|---|---|
-| shared | Sun tropical apparent longitude | 302.88831 | 302.88831 (Skyfield 1.55 + JPL DE421) | 5.86e-06 | stable | high | pass |
+| shared | Sun tropical apparent longitude | 302.88831 | 302.88831 (Skyfield 1.55 + JPL DE421) | 5.93e-06 | stable | high | pass |
 | shared | Moon tropical apparent longitude | 94.34837 | 94.34830 (Skyfield 1.55 + JPL DE421) | 7.05e-05 | stable | high | pass |
-| shared | Mercury tropical apparent longitude | 288.39007 | 288.39007 (Skyfield 1.55 + JPL DE421) | 8.86e-06 | stable | high | pass |
-| shared | Venus tropical apparent longitude | 286.41955 | 286.41954 (Skyfield 1.55 + JPL DE421) | 7.25e-06 | stable | high | pass |
-| shared | Mars tropical apparent longitude | 259.48774 | 259.48773 (Skyfield 1.55 + JPL DE421) | 4.04e-06 | stable | high | pass |
-| shared | Jupiter tropical apparent longitude | 198.69557 | 198.69557 (Skyfield 1.55 + JPL DE421) | 5.48e-07 | stable | high | pass |
-| shared | Saturn tropical apparent longitude | 113.15507 | 113.15507 (Skyfield 1.55 + JPL DE421) | 4.00e-07 | stable | high | pass |
+| shared | Mercury tropical apparent longitude | 288.39007 | 288.39007 (Skyfield 1.55 + JPL DE421) | 8.94e-06 | stable | high | pass |
+| shared | Venus tropical apparent longitude | 286.41955 | 286.41954 (Skyfield 1.55 + JPL DE421) | 7.33e-06 | stable | high | pass |
+| shared | Mars tropical apparent longitude | 259.48774 | 259.48773 (Skyfield 1.55 + JPL DE421) | 4.05e-06 | stable | high | pass |
+| shared | Jupiter tropical apparent longitude | 198.69557 | 198.69557 (Skyfield 1.55 + JPL DE421) | 4.98e-07 | stable | high | pass |
+| shared | Saturn tropical apparent longitude | 113.15507 | 113.15507 (Skyfield 1.55 + JPL DE421) | 4.29e-07 | stable | high | pass |
 | jyotisha | Mean lunar node (Rahu) tropical longitude | 27.16764 | 27.16941 (Meeus (1998) ch.47 polynomial, hand-coded) | 1.76e-03 | stable | high | pass |
 | jyotisha | True lunar node | 27.10619 | — (none) | — | stable | medium | single-engine |
 | western | Ascendant tropical longitude | 214.49503 | 214.49321 (spherical formula with Skyfield GAST + true obliquity (hand-coded)) | 1.83e-03 | stable | high | pass |
@@ -44,7 +44,7 @@ Invariant failures: none. Systems halted: none.
 | bazi | Hidden stems | [["庚", "壬", "戊"], ["己", "癸", "辛"], ["己", "丁", "乙"], ["己", "癸", "辛"]] | [["庚", "壬", "戊"], ["己", "癸", "辛"], ["己", "丁", "乙"], ["己", "癸", "辛"]] (lunar_python table) | 0 | stable | high | pass |
 | bazi | Day Master strength | weak | — (none) | — | stable | medium | pass |
 | bazi | Useful God / favorable element | ["wood"] | — (none) | — | stable | medium | pass |
-| bazi | Da Yun start | 2010-11-30T23:30:22+05:30 | {"input": "birth converted to Beijing time 2005-01-23 03:30", "sect1_start": "2010-12-03 03:30:00", "sect2_start": "2010-11-30 11:30:00", "sect1_first_pillar": "丙子", "note": "different day-count conventions; spread is school-dependent"} (lunar_python sect1/sect2 (Beijing-time input)) | ~0-5 days | stable | medium | pass |
+| bazi | Da Yun start | 2010-11-30T23:30:20+05:30 | {"input": "birth converted to Beijing time 2005-01-23 03:30", "sect1_start": "2010-12-03 03:30:00", "sect2_start": "2010-11-30 11:30:00", "sect1_first_pillar": "丙子", "note": "different day-count conventions; spread is school-dependent"} (lunar_python sect1/sect2 (Beijing-time input)) | ~0-5 days | stable | medium | pass |
 | jyotisha | Vimshottari full cycle = 120 years | 120 | 120 (invariant) | 0 | stable | high | pass |
 | jyotisha | Vimshottari balance at birth (Rahu, years) | 12.92982 | 12.92992 (Skyfield Moon - (mean Lahiri + Skyfield nutation)) | 3.48e-02 | stable | high | pass |
 | jyotisha | Rahu-Ketu separation | 180.00000 | 180.00000 (invariant) | 0.00e+00 | stable | high | pass |

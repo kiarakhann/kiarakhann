@@ -1,20 +1,20 @@
 {
-  "execution_timestamp_utc": "2026-10-05T00:04:18+00:00",
+  "execution_timestamp_utc": "2026-12-14T22:11:05+00:00",
   "runtime": {
     "python": "3.12.3",
-    "node": "v22.22.0",
-    "platform": "Linux-6.18.44-fc-v70-x86_64-with-glibc2.39"
+    "node": "v22.23.5",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"
   },
   "python_packages": [
-    "certifi==2026.7.22",
+    "certifi==2026.11.20",
     "cffi==2.1.1",
     "convertdate==2.5.1",
-    "flatbuffers==25.12.19",
-    "h3==4.5.0",
+    "flatbuffers==26.12.11",
+    "h3==4.5.1",
     "jplephem==2.24",
     "lunar-python==1.4.8",
-    "numpy==2.5.3",
-    "pycparser==3.0",
+    "numpy==2.5.5",
+    "pycparser==3.12",
     "pymeeus==0.5.12",
     "pyswisseph==2.10.3.2",
     "sgp4==2.27",
@@ -30,7 +30,7 @@
   "ephemerides": {
     "ephe/sepl_18.se1": {
       "source": "github.com/aloistr/swisseph ephe/",
-      "sha256": "ca1393ceab3a44fbc895887cf789c68819ae6a1cbc9b22225872dbe4ccd99a66"
+      "sha256": "9f057b316b1890a7f9340d0bf92db96edbab4939dbcc54762b62f6a70a059eb0"
     },
     "ephe/semo_18.se1": {
       "source": "github.com/aloistr/swisseph ephe/",
@@ -135,7 +135,7 @@
     }
   },
   "source_sha256": {
-    "chart/builder.py": "91811c24f34351a26d4fb0708e3d0eaa6a124d8a0fdf7fda52b550562c9ceb09",
+    "chart/builder.py": "b52d6553e7cbddd326b788b6977e7cbb4f943b272400525f0b228d3032e8051e",
     "chart/common.py": "adc4478e23b57be4a79c9e4a2c8806dd2df33ce18c2a26bda531faa271e4fe1b",
     "chart/report.py": "a9cf11ac79150ab044fa534f2064c3aab93ede6d9a53b77e4ccb597b76252ab0",
     "chart/synthesize.py": "66b46b8441152546d1ec5b9c3e38b59fa8767fa99accb0df43a79a3bc76b7f40",

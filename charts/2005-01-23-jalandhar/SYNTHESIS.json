@@ -1668,10 +1668,10 @@
     }
   },
   "chronology": {
-    "reference_date": "2026-10-05",
+    "reference_date": "2026-12-14",
     "horizon": "2045-01-23",
     "base_rate": {
-      "share_of_days_with_any_moderate_or_strong": 0.9444216290212183,
+      "share_of_days_with_any_moderate_or_strong": 0.9682409308692677,
       "share_of_days_with_any_strong": 0.12854209445585216,
       "note": "high base rate means individual MODERATE windows carry little information"
     },
@@ -1716,8 +1716,8 @@
         ],
         "sinic": [
           "Da Yun 乙亥 (偏印/正官)",
-          "Zi Wei decadal 兄弟 子 [庚子 hour]",
-          "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
+          "Zi Wei decadal 夫妻 亥 [庚子 hour]",
+          "Zi Wei decadal 夫妻 戌 [辛丑 hour]"
         ]
       }
     },
@@ -1960,7 +1960,7 @@
     "timeline": [
       {
         "start": "2005-01-23",
-        "end": "2006-01-23",
+        "end": "2005-02-09",
         "convergences": [],
         "active": {
           "jyotisha": [
@@ -1970,6 +1970,33 @@
             "profection H1 Scorpio (Mars in natal H2)"
           ],
           "sinic": []
+        }
+      },
+      {
+        "start": "2005-02-09",
+        "end": "2006-01-23",
+        "convergences": [
+          {
+            "domain": "D1",
+            "domain_name": "Self/identity",
+            "clusters": [
+              "western",
+              "sinic"
+            ],
+            "level": "MODERATE"
+          }
+        ],
+        "active": {
+          "jyotisha": [
+            "Rahu/Saturn MD/AD"
+          ],
+          "western": [
+            "profection H1 Scorpio (Mars in natal H2)"
+          ],
+          "sinic": [
+            "Zi Wei decadal 命宫 丑 [庚子 hour]",
+            "Zi Wei decadal 命宫 子 [辛丑 hour]"
+          ]
         }
       },
       {
@@ -1993,7 +2020,10 @@
           "western": [
             "profection H2 Sagittarius (Jupiter in natal H12)"
           ],
-          "sinic": []
+          "sinic": [
+            "Zi Wei decadal 命宫 丑 [庚子 hour]",
+            "Zi Wei decadal 命宫 子 [辛丑 hour]"
+          ]
         }
       },
       {
@@ -2327,7 +2357,7 @@
       },
       {
         "start": "2015-01-23",
-        "end": "2015-06-11",
+        "end": "2015-02-19",
         "convergences": [
           {
             "domain": "D3",
@@ -2354,6 +2384,43 @@
         }
       },
       {
+        "start": "2015-02-19",
+        "end": "2015-06-11",
+        "convergences": [
+          {
+            "domain": "D3",
+            "domain_name": "Wealth/gains",
+            "clusters": [
+              "jyotisha",
+              "western"
+            ],
+            "level": "MODERATE"
+          },
+          {
+            "domain": "D5",
+            "domain_name": "Family/roots/home",
+            "clusters": [
+              "jyotisha",
+              "sinic"
+            ],
+            "level": "MODERATE"
+          }
+        ],
+        "active": {
+          "jyotisha": [
+            "Rahu/Sun MD/AD"
+          ],
+          "western": [
+            "profection H11 Virgo (Mercury in natal H3)"
+          ],
+          "sinic": [
+            "Da Yun 丙子 (劫财/七杀)",
+            "Zi Wei decadal 兄弟 子 [庚子 hour]",
+            "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
+          ]
+        }
+      },
+      {
         "start": "2015-06-11",
         "end": "2016-01-23",
         "convergences": [
@@ -2376,8 +2443,8 @@
           ],
           "sinic": [
             "Da Yun 丙子 (劫财/七杀)",
-            "Zi Wei decadal 命宫 丑 [庚子 hour]",
-            "Zi Wei decadal 命宫 子 [辛丑 hour]"
+            "Zi Wei decadal 兄弟 子 [庚子 hour]",
+            "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
           ]
         }
       },
@@ -2413,8 +2480,8 @@
           ],
           "sinic": [
             "Da Yun 丙子 (劫财/七杀)",
-            "Zi Wei decadal 命宫 丑 [庚子 hour]",
-            "Zi Wei decadal 命宫 子 [辛丑 hour]"
+            "Zi Wei decadal 兄弟 子 [庚子 hour]",
+            "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
           ]
         }
       },
@@ -2898,8 +2965,8 @@
           ],
           "sinic": [
             "Da Yun 乙亥 (偏印/正官)",
-            "Zi Wei decadal 兄弟 子 [庚子 hour]",
-            "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
+            "Zi Wei decadal 夫妻 亥 [庚子 hour]",
+            "Zi Wei decadal 夫妻 戌 [辛丑 hour]"
           ]
         }
       },
@@ -2944,8 +3011,8 @@
           ],
           "sinic": [
             "Da Yun 乙亥 (偏印/正官)",
-            "Zi Wei decadal 兄弟 子 [庚子 hour]",
-            "Zi Wei decadal 兄弟 亥 [辛丑 hour]"
+            "Zi Wei decadal 夫妻 亥 [庚子 hour]",
+            "Zi Wei decadal 夫妻 戌 [辛丑 hour]"
           ]
         }
       },
@@ -3351,7 +3418,7 @@
       },
       {
         "start": "2035-01-23",
-        "end": "2036-01-23",
+        "end": "2035-02-08",
         "convergences": [
           {
             "domain": "D4",
@@ -3405,7 +3472,7 @@
         }
       },
       {
-        "start": "2036-01-23",
+        "start": "2035-02-08",
         "end": "2036-12-31",
         "convergences": [
           {
@@ -3441,12 +3508,12 @@
             "Saturn/Saturn MD/AD"
           ],
           "western": [
-            "profection H8 Gemini (Mercury in natal H3)"
+            "profection H7 Taurus (Venus in natal H3)"
           ],
           "sinic": [
             "Da Yun 甲戌 (正印/伤官)",
-            "Zi Wei decadal 夫妻 亥 [庚子 hour]",
-            "Zi Wei decadal 夫妻 戌 [辛丑 hour]"
+            "Zi Wei decadal 子女 戌 [庚子 hour]",
+            "Zi Wei decadal 子女 酉 [辛丑 hour]"
           ]
         }
       },

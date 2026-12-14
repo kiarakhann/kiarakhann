@@ -894,8 +894,9 @@ def ziwei(local, inp, yearly_dates):
     out = subprocess.run(["node", "run.js", json.dumps(req)], cwd=f"{ROOT}/ziwei",
                          capture_output=True, text=True, check=True)
     z = json.loads(out.stdout)
-    # nominal-age -> Gregorian dates via Chinese New Year (lunar_python)
-    by = local.year
+    # nominal-age -> Gregorian dates via Chinese New Year (lunar_python); age 1 is the lunar birth year,
+    # which is the previous Gregorian year for a birth before Chinese New Year
+    by = z["lunar"]["lunarYear"]
 
     def cny(y):
         return Lunar.fromYmd(y, 1, 1).getSolar().toYmd()
